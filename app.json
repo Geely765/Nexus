@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Nexus AI",
+    "slug": "nexus-ai",
+    "scheme": "nexusai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nexusai.mobile"
+    },
+    "android": {
+      "package": "com.nexusai.mobile"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
